@@ -27,4 +27,5 @@ This project helps students track their preparation progress and manage daily st
 
 ## Live Demo
 
-Coming soon.
+https://anushkagupta09343-lab.github.io/LocalRepo-01/
+
