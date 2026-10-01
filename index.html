@@ -1,4 +1,189 @@
-<p>
-    This is new repo.
-</p>
-<p> This is the new feature </p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exam Countdown</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header>
+            <h1>🎓 Exam Countdown</h1>
+            <p>Stay consistent. Stay focused. Crack your exam.</p>
+        </header>
+
+
+        <!-- EXAM INFORMATION -->
+        <section class="exam-box">
+
+            <h2>CUET UG 2027</h2>
+
+            <p class="exam-date">
+                Exam Date: <strong>15 May 2027</strong>
+            </p>
+
+            <!-- COUNTDOWN -->
+            <div class="countdown">
+
+                <div class="time-box">
+                    <span id="days">0</span>
+                    <small>Days</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">0</span>
+                    <small>Hours</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">0</span>
+                    <small>Minutes</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">0</span>
+                    <small>Seconds</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STUDY PROGRESS -->
+        <section class="progress-section">
+
+            <h2>📊 Study Progress</h2>
+
+            <!-- MATHEMATICS -->
+            <div class="subject">
+
+                <div class="subject-heading">
+                    <span>Mathematics</span>
+                    <span id="mathPercentage">70%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div
+                        class="progress-fill"
+                        id="mathProgress"
+                        style="width: 70%;">
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- PHYSICS -->
+            <div class="subject">
+
+                <div class="subject-heading">
+                    <span>Physics</span>
+                    <span id="physicsPercentage">50%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div
+                        class="progress-fill"
+                        id="physicsProgress"
+                        style="width: 50%;">
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- CHEMISTRY -->
+            <div class="subject">
+
+                <div class="subject-heading">
+                    <span>Chemistry</span>
+                    <span id="chemistryPercentage">60%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div
+                        class="progress-fill"
+                        id="chemistryProgress"
+                        style="width: 60%;">
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ADD TASK -->
+        <section class="add-task-box">
+
+            <h2>➕ Add New Task</h2>
+
+            <div class="task-form">
+
+                <input
+                    type="text"
+                    id="newTask"
+                    placeholder="Enter your task..."
+                >
+
+                <select id="taskSubject">
+
+                    <option value="math">
+                        Mathematics
+                    </option>
+
+                    <option value="physics">
+                        Physics
+                    </option>
+
+                    <option value="chemistry">
+                        Chemistry
+                    </option>
+
+                </select>
+
+                <button id="addTaskButton">
+                    Add Task
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TODAY'S TASKS -->
+        <section class="tasks-section">
+
+            <div class="tasks-heading">
+
+                <h2>📝 Today's Tasks</h2>
+
+                <span class="task-counter">
+                    <span id="taskCount">0</span> /
+                    <span id="totalTasks">0</span>
+                    Completed
+                </span>
+
+            </div>
+
+
+            <!-- TASKS WILL APPEAR HERE -->
+            <div id="taskList"></div>
+
+        </section>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
